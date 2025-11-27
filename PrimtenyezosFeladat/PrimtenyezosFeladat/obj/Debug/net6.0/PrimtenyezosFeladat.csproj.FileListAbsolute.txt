@@ -1,0 +1,14 @@
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\bin\Debug\net6.0\PrimtenyezosFeladat.exe
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\bin\Debug\net6.0\PrimtenyezosFeladat.deps.json
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\bin\Debug\net6.0\PrimtenyezosFeladat.runtimeconfig.json
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\bin\Debug\net6.0\PrimtenyezosFeladat.dll
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\bin\Debug\net6.0\PrimtenyezosFeladat.pdb
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.AssemblyInfoInputs.cache
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.AssemblyInfo.cs
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.csproj.CoreCompileInputs.cache
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.dll
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\refint\PrimtenyezosFeladat.dll
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.pdb
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\PrimtenyezosFeladat.genruntimeconfig.cache
+C:\Users\makay\Desktop\prog\C#\SULIS\PrimtenyezosFeladat\PrimtenyezosFeladat\obj\Debug\net6.0\ref\PrimtenyezosFeladat.dll
